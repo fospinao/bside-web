@@ -1,6 +1,4 @@
 [
-  {"tipo": "video", "youtubeId": "v1dX9gM7l1M", "titulo": "Pulsar — Una 125 para cada colombiano", "categoria": "Brands"},
-  {"tipo": "video", "formato": "vertical", "youtubeId": "aEV7ElZjTDQ", "titulo": "Pulsar — Los héroes de las calles", "categoria": "Digital"},
   {
     "tipo": "video",
     "youtubeId": "bUTFp54x9s4",
@@ -9,14 +7,8 @@
   },
   {
     "tipo": "video",
-    "youtubeId": "lpVXER-4jt0",
-    "titulo": "Boxer — Feria de Sincelejo",
-    "categoria": "Events"
-  },
-  {
-    "tipo": "video",
-    "youtubeId": "vtaeEhLoP-8",
-    "titulo": "Alion — San Antonio",
+    "youtubeId": "v1dX9gM7l1M",
+    "titulo": "Pulsar — Una 125 para cada colombiano",
     "categoria": "Brands"
   },
   {
@@ -24,6 +16,12 @@
     "formato": "vertical",
     "youtubeId": "V_DVz-YXXYs",
     "titulo": "Wild & Pacific — Campaña",
+    "categoria": "Brands"
+  },
+  {
+    "tipo": "video",
+    "youtubeId": "vtaeEhLoP-8",
+    "titulo": "Alion — San Antonio",
     "categoria": "Brands"
   },
   {
@@ -42,6 +40,12 @@
   },
   {
     "tipo": "video",
+    "youtubeId": "lpVXER-4jt0",
+    "titulo": "Boxer — Feria de Sincelejo",
+    "categoria": "Events"
+  },
+  {
+    "tipo": "video",
     "formato": "vertical",
     "youtubeId": "xlAeHDVrWA8",
     "titulo": "Fiber — Campaña de redes",
@@ -52,6 +56,13 @@
     "youtubeId": "-AWsTjSfN7s",
     "titulo": "Bary — Video de producto",
     "categoria": "Brands"
+  },
+  {
+    "tipo": "video",
+    "formato": "vertical",
+    "youtubeId": "aEV7ElZjTDQ",
+    "titulo": "Pulsar — Los héroes de las calles",
+    "categoria": "Digital"
   },
   {
     "tipo": "video",
