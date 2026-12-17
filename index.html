@@ -229,6 +229,18 @@
   .video-meta .cat{font-family:var(--display);font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--naranja);display:block;margin-bottom:4px}
   .video-meta h3{font-family:var(--display);font-weight:500;font-size:1.05rem;color:#fff;letter-spacing:0}
 
+  /* FOTOGRAFÍA */
+  .fotos{padding:0 0 120px;background:var(--negro)}
+  .foto-grid{columns:3;column-gap:6px}
+  .foto-card{position:relative;display:block;width:100%;margin:0 0 6px;break-inside:avoid;overflow:hidden;background:var(--negro-2);border:none;padding:0;cursor:zoom-in;text-align:left}
+  .foto-card img{display:block;width:100%;height:auto;transition:transform .7s var(--ease),filter .5s;filter:brightness(.92)}
+  .foto-card:hover img{transform:scale(1.04);filter:brightness(1)}
+  .foto-card .foto-meta{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;opacity:0;transform:translateY(6px);transition:all .35s var(--ease)}
+  .foto-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,15,0) 55%,rgba(14,14,15,.85) 100%);opacity:0;transition:opacity .35s var(--ease)}
+  .foto-card:hover::after,.foto-card:hover .foto-meta{opacity:1;transform:none}
+  .foto-meta .cat{font-family:var(--display);font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--naranja);display:block;margin-bottom:3px}
+  .foto-meta h3{font-family:var(--display);font-weight:500;font-size:.98rem;color:#fff}
+
   .lightbox{position:fixed;inset:0;z-index:1000;background:rgba(8,8,9,.92);display:none;align-items:center;justify-content:center;padding:5vw}
   .lightbox.open{display:flex}
   .lightbox-frame.is-video{width:100%;max-width:none;width:min(96vw,calc(85vh*1.7778));aspect-ratio:16/9;background:#000}
@@ -241,8 +253,14 @@
   @media (max-width:980px){
     .video-grid{grid-template-columns:repeat(2,1fr)}
   }
+  @media (max-width:980px){
+    .foto-grid{columns:2}
+  }
   @media (max-width:640px){
     .video-grid{grid-template-columns:1fr}
+    .foto-grid{columns:2;column-gap:4px}
+    .foto-card{margin-bottom:4px}
+    .foto-card .foto-meta{display:none}
   }
 
   @media (max-width:980px){
@@ -383,11 +401,21 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 class="mask"><span>Nuestro trabajo</span></h2>
-      <p class="note" data-reveal="up">Una muestra de fotos y videos de proyectos reales. Esta sección se actualiza seguido — vuelve pronto por más.</p>
+      <p class="note" data-reveal="up">Una muestra de proyectos reales. Esta sección se actualiza seguido — vuelve pronto por más.</p>
     </div>
     <div class="video-grid" id="videoGrid" data-stagger="90">
       <p class="video-empty" id="videoEmpty">Estamos cargando los videos…</p>
     </div>
+  </div>
+</section>
+
+<section class="fotos" id="fotografia">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="mask"><span>Fotografía</span></h2>
+      <p class="note" data-reveal="up">Producto, marca, industria y personas. Imágenes que cuentan sin necesidad de movimiento.</p>
+    </div>
+    <div class="foto-grid" id="fotoGrid"></div>
   </div>
 </section>
 
@@ -705,8 +733,20 @@
           return;
         }
         empty.remove();
+        var fotoGrid = document.getElementById('fotoGrid');
         items.forEach(function(it){
           var tipo = it.tipo || (it.youtubeId ? 'video' : 'foto');
+          if(tipo === 'foto' && fotoGrid){
+            if(!it.imagen) return;
+            var fc = document.createElement('button');
+            fc.className = 'foto-card';
+            fc.setAttribute('data-reveal','up');
+            fc.innerHTML = '<img src="' + it.imagen + '" alt="' + (it.titulo || '') + '" loading="lazy">' +
+              '<span class="foto-meta">' + (it.categoria ? '<span class="cat">' + it.categoria + '</span>' : '') + '<h3>' + (it.titulo || '') + '</h3></span>';
+            fc.addEventListener('click', function(){ openPhoto(it.imagen, it.titulo); });
+            fotoGrid.appendChild(fc);
+            return;
+          }
           var card = document.createElement('button');
           card.className = 'video-card';
           card.setAttribute('data-reveal','up');
@@ -739,6 +779,11 @@
         var step = parseInt(grid.dataset.stagger,10) || 90;
         var cards = grid.querySelectorAll('[data-reveal]');
         cards.forEach(function(el,i){ el.style.transitionDelay = (i*step)+'ms'; });
+        if(fotoGrid){
+          var fcards = fotoGrid.querySelectorAll('[data-reveal]');
+          fcards.forEach(function(el,i){ el.style.transitionDelay = ((i%6)*70)+'ms'; });
+          cards = Array.prototype.slice.call(cards).concat(Array.prototype.slice.call(fcards));
+        }
         if(typeof io !== 'undefined'){
           cards.forEach(function(el){ io.observe(el); });
         } else {
