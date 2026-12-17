@@ -129,7 +129,7 @@
   .burger{display:none;background:none;border:0;color:var(--blanco);font-size:1.6rem;cursor:pointer}
 
   /* HERO */
-  .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+  .hero{position:relative;min-height:min(82vh,860px);display:flex;align-items:center;padding:110px 0 90px;overflow:hidden}
   .hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
   .hero-bg img{width:100%;height:120%;object-fit:cover;opacity:.26;filter:grayscale(.5) contrast(1.05);transform:translate3d(0,0,0) scale(1.05);will-change:transform}
   .hero-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
@@ -253,6 +253,14 @@
   .lightbox-close{position:absolute;top:24px;right:28px;background:none;border:none;color:#fff;font-size:1.6rem;cursor:pointer;line-height:1;padding:8px;z-index:1001}
   .lightbox-close:hover{color:var(--naranja)}
 
+  @media (min-width:1200px){
+    .video-grid{grid-template-columns:repeat(4,1fr)}
+    .foto-grid{columns:4}
+  }
+  /* El primer video va destacado (2x2). Con 13 videos la cuadrícula queda completa en 4 y en 2 columnas. */
+  .video-grid .video-card:first-of-type{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .video-grid .video-card:first-of-type img{position:absolute;inset:0}
+  .video-grid .video-card:first-of-type .video-meta h3{font-size:1.4rem}
   @media (max-width:980px){
     .video-grid{grid-template-columns:repeat(2,1fr)}
   }
@@ -260,7 +268,13 @@
     .foto-grid{columns:2}
   }
   @media (max-width:640px){
-    .video-grid{grid-template-columns:1fr}
+    .video-grid{grid-template-columns:repeat(2,1fr);gap:4px}
+    .video-meta{left:10px;right:10px;bottom:9px}
+    .video-meta .cat{font-size:.52rem;letter-spacing:.14em;margin-bottom:2px}
+    .video-meta h3{font-size:.78rem;line-height:1.25}
+    .video-grid .video-card:first-of-type .video-meta h3{font-size:1rem}
+    .video-play{width:40px;height:40px}
+    .video-play svg{width:12px;height:12px}
     .foto-grid{columns:2;column-gap:4px}
     .foto-card{margin-bottom:4px}
     .foto-card .foto-meta{display:none}
@@ -283,8 +297,21 @@
     .burger{display:block}
     .serv-lista{grid-template-columns:1fr}
     .serv-lista .serv:nth-child(n),.serv-lista .serv:nth-child(2n){padding:28px 0;border-left:none}
-    .logos{grid-template-columns:repeat(2,1fr)}
+    .logos{grid-template-columns:repeat(3,1fr)}
+    .logos span{padding:18px 8px;min-height:72px}
     .sec-head .note{text-align:left}
+    .sec-head{margin-bottom:32px;gap:16px}
+    /* menos aire vertical en celular */
+    .showreel{padding-top:84px}
+    .hero{min-height:0;padding:64px 0 60px}
+    .scrollcue{display:none}
+    .manifiesto,.ruido,.clientes,.cta{padding:68px 0}
+    .servicios{padding:64px 0 56px}
+    .galeria{padding:64px 0 48px}
+    .fotos{padding:0 0 64px}
+    .clientes h2{margin-bottom:32px}
+    .serv-lista .serv:nth-child(n),.serv-lista .serv:nth-child(2n){padding:22px 0}
+    .serv{gap:10px}
   }
   @media (prefers-reduced-motion:reduce){
     [data-reveal],.mask>span{opacity:1!important;transform:none!important} .logos span{opacity:.45!important}
