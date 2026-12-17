@@ -157,7 +157,7 @@
   .showreel{background:var(--negro);padding:110px 0 0}
   .reel-frame{width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
   .reel-frame iframe{width:100%;height:100%;border:0;display:block}
-  .manifiesto{padding:120px 0;background:var(--negro)}
+  .manifiesto{padding:120px 0;background:var(--negro);border-top:1px solid var(--linea-dark)}
   .manifiesto .wrap{display:grid;grid-template-columns:1fr 2fr;gap:60px;align-items:start}
   .manifiesto .big{font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,3.4vw,2.7rem);line-height:1.18;letter-spacing:-.01em}
   .manifiesto .big b{color:var(--naranja);font-weight:600}
@@ -265,6 +265,7 @@
   .video-grid .video-card:first-of-type .video-meta h3{font-size:1.4rem}
   @media (max-width:980px){
     .video-grid{grid-template-columns:repeat(2,1fr)}
+    .video-grid .video-card:first-of-type{grid-row:auto;aspect-ratio:16/9}
   }
   @media (max-width:980px){
     .foto-grid{columns:2}
@@ -335,10 +336,10 @@
         <img src="assets/logos/logo-bside-blanco.png" alt="B Side">
       </a>
       <div class="menu" id="menu">
+        <a href="#portafolio">Portafolio</a>
         <a href="#manifiesto">Nosotros</a>
         <a href="#servicios">Servicios</a>
         <a href="#clientes">Clientes</a>
-        <a href="#portafolio">Portafolio</a>
         <a href="#contacto" class="nav-cta">Hablemos</a>
       </div>
       <button class="burger" id="burger" aria-label="Abrir menú">☰</button>
@@ -380,6 +381,33 @@
   <div class="scrollcue" id="scrollcue">Scroll</div>
 </section>
 
+
+<section class="galeria" id="portafolio">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="mask"><span>Nuestro trabajo</span></h2>
+      <p class="note" data-reveal="up">Una muestra de proyectos reales. Esta sección se actualiza seguido — vuelve pronto por más.</p>
+    </div>
+    <div class="video-grid" id="videoGrid" data-stagger="90">
+      <p class="video-empty" id="videoEmpty">Estamos cargando los videos…</p>
+    </div>
+  </div>
+</section>
+
+<section class="fotos" id="fotografia">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="mask"><span>Fotografía</span></h2>
+      <p class="note" data-reveal="up">Producto, marca, industria y personas. Imágenes que cuentan sin necesidad de movimiento.</p>
+    </div>
+    <div class="foto-grid" id="fotoGrid"></div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
+  <div class="lightbox-frame" id="lightboxFrame"></div>
+</div>
 
 <section class="manifiesto" id="manifiesto">
   <div class="wrap">
@@ -439,33 +467,6 @@
     </div>
   </div>
 </section>
-
-<section class="galeria" id="portafolio">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="mask"><span>Nuestro trabajo</span></h2>
-      <p class="note" data-reveal="up">Una muestra de proyectos reales. Esta sección se actualiza seguido — vuelve pronto por más.</p>
-    </div>
-    <div class="video-grid" id="videoGrid" data-stagger="90">
-      <p class="video-empty" id="videoEmpty">Estamos cargando los videos…</p>
-    </div>
-  </div>
-</section>
-
-<section class="fotos" id="fotografia">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="mask"><span>Fotografía</span></h2>
-      <p class="note" data-reveal="up">Producto, marca, industria y personas. Imágenes que cuentan sin necesidad de movimiento.</p>
-    </div>
-    <div class="foto-grid" id="fotoGrid"></div>
-  </div>
-</section>
-
-<div class="lightbox" id="lightbox">
-  <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
-  <div class="lightbox-frame" id="lightboxFrame"></div>
-</div>
 
 <section class="ruido">
   <div class="wrap" data-stagger="140">
@@ -653,10 +654,10 @@
         <img src="assets/logos/logo-bside-blanco.png" alt="B Side">
       </div>
       <div class="foot-nav">
+        <a href="#portafolio">Portafolio</a>
         <a href="#manifiesto">Nosotros</a>
         <a href="#servicios">Servicios</a>
         <a href="#clientes">Clientes</a>
-        <a href="#portafolio">Portafolio</a>
         <a href="#contacto">Contacto</a>
       </div>
     </div>
