@@ -9,6 +9,12 @@
   },
   {
     "tipo": "video",
+    "youtubeId": "lpVXER-4jt0",
+    "titulo": "Boxer — Feria de Sincelejo",
+    "categoria": "Events"
+  },
+  {
+    "tipo": "video",
     "formato": "vertical",
     "youtubeId": "V_DVz-YXXYs",
     "titulo": "Wild & Pacific — Campaña",
