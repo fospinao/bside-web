@@ -809,6 +809,7 @@
 
           // Miniatura 16:9 sin franjas negras; si YouTube no tiene la versión grande, usa la normal recortando las franjas
           var im = card.querySelector('img');
+          if(it.recortarFranjas) im.classList.add('lb');
           if(tipo === 'video' && !esVertical && !it.thumbnail){
             var usarRespaldo = function(){
               if(im.dataset.fb) return; im.dataset.fb = '1';
