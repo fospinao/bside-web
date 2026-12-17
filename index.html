@@ -157,13 +157,6 @@
   .showreel{background:var(--negro);padding:110px 0 0}
   .reel-frame{width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
   .reel-frame iframe{width:100%;height:100%;border:0;display:block}
-  .manifiesto{padding:120px 0;background:var(--negro);border-top:1px solid var(--linea-dark)}
-  .manifiesto .wrap{display:grid;grid-template-columns:1fr 2fr;gap:60px;align-items:start}
-  .manifiesto .big{font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,3.4vw,2.7rem);line-height:1.18;letter-spacing:-.01em}
-  .manifiesto .big b{color:var(--naranja);font-weight:600}
-  .manifiesto .side{font-size:1.02rem;color:var(--g25);border-top:2px solid var(--naranja);padding-top:28px;line-height:1.65}
-  .manifiesto .mani-tit{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(2rem,4.5vw,3.4rem);line-height:1;color:var(--blanco);margin-bottom:22px}
-  .manifiesto .side p{max-width:34ch}
 
   /* SERVICIOS / TRACKLIST */
   .servicios{padding:110px 0 120px;background:var(--negro-2)}
@@ -284,8 +277,7 @@
   }
 
   @media (max-width:980px){
-    .manifiesto .wrap{grid-template-columns:1fr;gap:30px}
-    .hero-grid{grid-template-columns:1fr;gap:34px;align-items:start}
+      .hero-grid{grid-template-columns:1fr;gap:34px;align-items:start}
     .hero-side{border-left:none;padding-left:0;padding-bottom:0}
     .serv-lista{grid-template-columns:repeat(2,1fr)}
     .serv-lista .serv:nth-child(n){padding:32px 28px 30px 0;border-left:none}
@@ -306,8 +298,7 @@
     .showreel{padding-top:84px}
     .hero{min-height:0;padding:64px 0 60px}
     .scrollcue{display:none}
-    .manifiesto,.ruido,.clientes,.cta{padding:68px 0}
-    .servicios{padding:64px 0 56px}
+      .servicios{padding:64px 0 56px}
     .galeria{padding:64px 0 48px}
     .fotos{padding:0 0 64px}
     .clientes h2{margin-bottom:32px}
@@ -337,7 +328,6 @@
       </a>
       <div class="menu" id="menu">
         <a href="#portafolio">Portafolio</a>
-        <a href="#manifiesto">Nosotros</a>
         <a href="#servicios">Servicios</a>
         <a href="#clientes">Clientes</a>
         <a href="#contacto" class="nav-cta">Hablemos</a>
@@ -356,6 +346,7 @@
 </section>
 
 <section class="hero" id="top">
+  <span id="manifiesto" aria-hidden="true"></span>
   <div class="hero-bg">
     <img id="heroImg" src="assets/hero.jpg" alt="Producción audiovisual B Side Media Co. — detrás de cámaras">
     <video id="heroVideo" muted loop playsinline preload="auto" aria-hidden="true">
@@ -408,18 +399,6 @@
   <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
   <div class="lightbox-frame" id="lightboxFrame"></div>
 </div>
-
-<section class="manifiesto" id="manifiesto">
-  <div class="wrap">
-    <div class="side" data-reveal="left">
-      <h2 class="mani-tit">Quiénes somos</h2>
-      <p>No seguimos fórmulas, no repetimos lo que ya existe y no creemos en lo obvio.</p>
-    </div>
-    <div class="big" data-reveal="up">
-      Somos la productora que decidió hacer las cosas de forma diferente. Por eso somos <b>el lado B</b>: el lugar donde las ideas toman caminos inesperados y cada proyecto encuentra una forma propia de existir.
-    </div>
-  </div>
-</section>
 
 <section class="servicios" id="servicios">
   <div class="wrap">
@@ -655,7 +634,6 @@
       </div>
       <div class="foot-nav">
         <a href="#portafolio">Portafolio</a>
-        <a href="#manifiesto">Nosotros</a>
         <a href="#servicios">Servicios</a>
         <a href="#clientes">Clientes</a>
         <a href="#contacto">Contacto</a>
