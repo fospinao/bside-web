@@ -135,11 +135,14 @@
   .hero-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
   .hero-bg video.playing{opacity:.45}
   .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,15,.6) 0%,rgba(14,14,15,.82) 55%,var(--negro) 100%)}
-  .hero .wrap{position:relative;z-index:2}
-  .hero h1{font-size:clamp(3rem,9vw,7.2rem);margin:24px 0 28px}
-  .hero h1 .sub{font-size:clamp(1.1rem,2.6vw,2rem);font-weight:400;letter-spacing:.02em;color:var(--g25)}
+  .hero .wrap{position:relative;z-index:2;width:100%}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(40px,6vw,120px);align-items:end}
+  .hero-side{padding-bottom:12px;border-left:2px solid var(--naranja);padding-left:clamp(24px,2.5vw,40px)}
+  .hero h1{font-size:clamp(3rem,8.2vw,10rem);line-height:.92;margin:24px 0 0}
+  .hero h1 .mask:first-child>span{white-space:nowrap}
+  .hero h1 .sub{font-size:clamp(1.1rem,2.4vw,2.6rem);line-height:1.1;font-weight:400;letter-spacing:.02em;color:var(--g25)}
   .hero h1 .mask:last-child{margin-top:14px}
-  .hero p.lead{max-width:560px;font-size:1.08rem;color:var(--g25);margin-bottom:38px}
+  .hero p.lead{max-width:520px;font-size:clamp(1rem,1.1vw,1.2rem);line-height:1.7;color:var(--g25);margin-bottom:34px}
   .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
   .btn{font-family:var(--display);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;padding:16px 30px;cursor:pointer;transition:all .25s;display:inline-flex;align-items:center;gap:10px;border:1px solid transparent}
   .btn-primary{background:var(--naranja);color:var(--negro)}
@@ -265,6 +268,8 @@
 
   @media (max-width:980px){
     .manifiesto .wrap{grid-template-columns:1fr;gap:30px}
+    .hero-grid{grid-template-columns:1fr;gap:34px;align-items:start}
+    .hero-side{border-left:none;padding-left:0;padding-bottom:0}
     .serv-lista{grid-template-columns:repeat(2,1fr)}
     .serv-lista .serv:nth-child(n){padding:32px 28px 30px 0;border-left:none}
     .serv-lista .serv:nth-child(2n){padding-left:28px;border-left:1px solid var(--linea-dark)}
@@ -322,16 +327,20 @@
       <source src="assets/hero-reel.mp4" type="video/mp4">
     </video>
   </div>
-  <div class="wrap" data-stagger="120">
+  <div class="wrap hero-grid" data-stagger="120">
+    <div class="hero-main">
     <span class="eyebrow" data-reveal="up">Productora audiovisual · Colombia</span>
     <h1 class="display">
       <span class="mask"><span>El lado B</span></span>
       <span class="mask"><span class="sub">de la producción audiovisual.</span></span>
     </h1>
+    </div>
+    <div class="hero-side">
     <p class="lead" data-reveal="up">Cambiamos la manera en que las marcas conectan con las personas. Hacemos las cosas diferente, celebramos lo espontáneo y construimos historias que la gente realmente quiere ver.</p>
     <div class="hero-actions" data-reveal="up">
       <a href="#showreel" class="btn btn-primary" id="showreelBtn">Ver showreel →</a>
       <a href="#servicios" class="btn btn-ghost">Qué hacemos</a>
+    </div>
     </div>
   </div>
   <div class="scrollcue" id="scrollcue">Scroll</div>
