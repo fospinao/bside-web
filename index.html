@@ -165,16 +165,15 @@
   .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
   .sec-head h2{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(2rem,4.5vw,3.4rem);line-height:1;color:var(--blanco)}
   .sec-head .note{font-size:.9rem;color:var(--g50);max-width:300px;text-align:right}
-  .tracklist{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-  .track{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--negro);cursor:pointer;display:block}
-  .track img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25);transition:transform .6s ease,filter .5s}
-  .track::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,15,0) 28%,rgba(14,14,15,.9) 92%);transition:background .4s}
-  .track:hover img{transform:scale(1.05);filter:grayscale(0)}
-  .track .idx{position:absolute;top:18px;left:20px;z-index:3;font-family:var(--display);font-weight:700;font-size:.78rem;letter-spacing:.12em;color:var(--naranja)}
-  .track .meta{position:absolute;left:22px;right:22px;bottom:24px;z-index:3}
-  .track .meta h3{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.01em;font-size:1.45rem;color:#fff;margin-bottom:0;transition:transform .45s var(--ease)}
-  .track .meta p{font-size:.8rem;line-height:1.55;color:var(--g25);opacity:0;max-height:0;margin-top:0;overflow:hidden;transform:translateY(6px);transition:opacity .4s var(--ease),max-height .55s var(--ease),margin-top .4s var(--ease),transform .4s var(--ease)}
-  .track:hover .meta p,.track:focus-within .meta p{opacity:1;max-height:220px;margin-top:10px;transform:none}
+  .serv-lista{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linea-dark)}
+  .serv{display:flex;flex-direction:column;gap:14px;padding:38px 34px 34px 0;border-bottom:1px solid var(--linea-dark);color:inherit;text-decoration:none;transition:background .35s var(--ease)}
+  .serv-lista .serv:not(:nth-child(3n+1)){padding-left:34px;border-left:1px solid var(--linea-dark)}
+  .serv-idx{font-family:var(--display);font-weight:700;font-size:.78rem;letter-spacing:.14em;color:var(--naranja)}
+  .serv h3{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.01em;font-size:clamp(1.6rem,2.4vw,2.3rem);line-height:1;color:#fff;transition:color .3s var(--ease)}
+  .serv p{font-size:.95rem;line-height:1.65;color:var(--g25);max-width:38ch;flex:1}
+  .serv-mas{font-family:var(--display);font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--g50);transition:color .3s var(--ease),transform .3s var(--ease)}
+  .serv:hover h3{color:var(--naranja)}
+  .serv:hover .serv-mas{color:var(--naranja);transform:translateX(4px)}
 
   /* RUIDO band */
   .ruido{padding:120px 0;background:var(--negro);text-align:center;border-top:1px solid var(--linea-dark);border-bottom:1px solid var(--linea-dark)}
@@ -246,7 +245,9 @@
 
   @media (max-width:980px){
     .manifiesto .wrap{grid-template-columns:1fr;gap:30px}
-    .tracklist{grid-template-columns:repeat(2,1fr)}
+    .serv-lista{grid-template-columns:repeat(2,1fr)}
+    .serv-lista .serv:nth-child(n){padding:32px 28px 30px 0;border-left:none}
+    .serv-lista .serv:nth-child(2n){padding-left:28px;border-left:1px solid var(--linea-dark)}
     .logos{grid-template-columns:repeat(3,1fr)}
     .cta-grid{grid-template-columns:1fr;gap:40px;align-items:start}
   }
@@ -255,7 +256,8 @@
     .menu{display:none}
     .menu.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;background:var(--negro);padding:24px 22px;gap:20px;border-bottom:1px solid var(--linea-dark)}
     .burger{display:block}
-    .tracklist{grid-template-columns:1fr}
+    .serv-lista{grid-template-columns:1fr}
+    .serv-lista .serv:nth-child(n),.serv-lista .serv:nth-child(2n){padding:28px 0;border-left:none}
     .logos{grid-template-columns:repeat(2,1fr)}
     .sec-head .note{text-align:left}
   }
@@ -334,44 +336,43 @@
       <h2 class="mask"><span>Lo que hacemos</span></h2>
       <p class="note" data-reveal="up">Muchas maneras de contar. Todas empiezan igual: escuchando tu historia.</p>
     </div>
-    <div class="tracklist" data-stagger="100">
-
-      <a class="track" data-reveal="up" href="servicios/brands/">
-        <img data-service="brands" src="assets/servicios/brands.jpg" alt="Brands">
-        <span class="idx">B / 01</span>
-        <div class="meta"><h3>Brands</h3><p>Creamos piezas que conectan marcas con personas. Ideas, imagen y narrativa trabajando juntas para construir algo que se sienta vivo.</p></div>
+    <div class="serv-lista" data-stagger="90">
+      <a class="serv" data-reveal="up" href="servicios/brands/">
+        <span class="serv-idx">B / 01</span>
+        <h3>Brands</h3>
+        <p>Creamos piezas que conectan marcas con personas. Ideas, imagen y narrativa trabajando juntas para construir algo que se sienta vivo.</p>
+        <span class="serv-mas">Ver más →</span>
       </a>
-
-      <a class="track" data-reveal="up" href="servicios/stories/">
-        <img data-service="stories" src="https://static.wixstatic.com/media/377a3f_793e74df2eab42c9b3edd766c585d95c~mv2.jpg" alt="Stories">
-        <span class="idx">B / 02</span>
-        <div class="meta"><h3>Stories</h3><p>Somos storytellers visuales. Nos interesa lo que hay detrás, las personas, los procesos y la esencia que hace única cada historia.</p></div>
+      <a class="serv" data-reveal="up" href="servicios/stories/">
+        <span class="serv-idx">B / 02</span>
+        <h3>Stories</h3>
+        <p>Somos storytellers visuales. Nos interesa lo que hay detrás, las personas, los procesos y la esencia que hace única cada historia.</p>
+        <span class="serv-mas">Ver más →</span>
       </a>
-
-      <a class="track" data-reveal="up" href="servicios/events/">
-        <img data-service="events" src="assets/servicios/events.jpg" alt="Events">
-        <span class="idx">B / 03</span>
-        <div class="meta"><h3>Events</h3><p>Documentamos la energía de cada momento sin interrumpirlo. Imágenes que permiten volver a vivirlo.</p></div>
+      <a class="serv" data-reveal="up" href="servicios/events/">
+        <span class="serv-idx">B / 03</span>
+        <h3>Events</h3>
+        <p>Documentamos la energía de cada momento sin interrumpirlo. Imágenes que permiten volver a vivirlo.</p>
+        <span class="serv-mas">Ver más →</span>
       </a>
-
-      <a class="track" data-reveal="up" href="servicios/social/">
-        <img data-service="social" src="https://static.wixstatic.com/media/377a3f_91eec6e506f64bd0970c6340a8b7c19e~mv2.jpg" alt="Social">
-        <span class="idx">B / 04</span>
-        <div class="meta"><h3>Social</h3><p>Celebramos lo cercano, lo espontáneo y lo real. Recuerdos contados con sensibilidad y presencia.</p></div>
+      <a class="serv" data-reveal="up" href="servicios/social/">
+        <span class="serv-idx">B / 04</span>
+        <h3>Social</h3>
+        <p>Celebramos lo cercano, lo espontáneo y lo real. Recuerdos contados con sensibilidad y presencia.</p>
+        <span class="serv-mas">Ver más →</span>
       </a>
-
-      <a class="track" data-reveal="up" href="servicios/digital/">
-        <img data-service="digital" src="https://static.wixstatic.com/media/377a3f_51224baeafed425884d2d6b2abd1a2d4~mv2.jpg" alt="Digital">
-        <span class="idx">B / 05</span>
-        <div class="meta"><h3>Digital</h3><p>Contenido pensado para moverse rápido, conectar de inmediato y mantenerse fiel a la marca.</p></div>
+      <a class="serv" data-reveal="up" href="servicios/digital/">
+        <span class="serv-idx">B / 05</span>
+        <h3>Digital</h3>
+        <p>Contenido pensado para moverse rápido, conectar de inmediato y mantenerse fiel a la marca.</p>
+        <span class="serv-mas">Ver más →</span>
       </a>
-
-      <a class="track" data-reveal="up" href="servicios/photography/">
-        <img data-service="photography" src="assets/servicios/photography.jpg" alt="Photography">
-        <span class="idx">B / 06</span>
-        <div class="meta"><h3>Photography</h3><p>Fotografía creada desde la atmósfera, el detalle y la intención de cada escena.</p></div>
+      <a class="serv" data-reveal="up" href="servicios/photography/">
+        <span class="serv-idx">B / 06</span>
+        <h3>Photography</h3>
+        <p>Fotografía creada desde la atmósfera, el detalle y la intención de cada escena.</p>
+        <span class="serv-mas">Ver más →</span>
       </a>
-
     </div>
   </div>
 </section>
@@ -665,22 +666,6 @@
     }
     window.addEventListener('scroll',onScroll,{passive:true});
   }
-  /* ====== FOTOS DE PORTADA DE SERVICIOS ======
-     Lee content/servicios.json y reemplaza la foto de cada tarjeta
-     (Brands, Stories, Events, Social, Digital, Photography).
-     Si el archivo no existe o falla, se quedan las fotos actuales — nunca se rompe. */
-  (function(){
-    fetch('content/servicios.json')
-      .then(function(r){ if(!r.ok) throw new Error('no-file'); return r.json(); })
-      .then(function(map){
-        Object.keys(map).forEach(function(key){
-          var img = document.querySelector('img[data-service="' + key + '"]');
-          if(img && map[key]) img.src = map[key];
-        });
-      })
-      .catch(function(){ /* se quedan las fotos por defecto, sin error visible */ });
-  })();
-
   /* ====== PORTAFOLIO: FOTOS Y VIDEOS ======
      Esta sección lee el archivo content/portafolio.json.
      Para agregar, quitar o cambiar una foto o video, edita SOLO ese archivo
