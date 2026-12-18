@@ -20,15 +20,15 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
 <meta property="og:site_name" content="B Side Media Co.">
-<meta property="og:title" content="B Side Media Co. — Productora Audiovisual en Medellín">
+<meta property="og:title" content="B Side Media Co. | Productora Audiovisual en Medellín">
 <meta property="og:description" content="Video corporativo, cobertura de eventos, fotografía y contenido digital. El lado B de la producción audiovisual.">
 <meta property="og:url" content="https://bsidemediaco.com/">
 <meta property="og:image" content="https://bsidemediaco.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="B Side Media Co. — Productora audiovisual en Medellín, Colombia">
+<meta property="og:image:alt" content="B Side Media Co. | Productora audiovisual en Medellín, Colombia">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="B Side Media Co. — Productora Audiovisual en Medellín">
+<meta name="twitter:title" content="B Side Media Co. | Productora Audiovisual en Medellín">
 <meta name="twitter:description" content="Video corporativo, eventos, fotografía y contenido digital para marcas en Colombia.">
 <meta name="twitter:image" content="https://bsidemediaco.com/assets/og-image.jpg">
 
@@ -64,12 +64,12 @@
     "@type": "OfferCatalog",
     "name": "Servicios de producción audiovisual",
     "itemListElement": [
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brands — Video para marcas", "url": "https://bsidemediaco.com/servicios/brands/", "description": "Piezas audiovisuales que conectan marcas con personas: idea, imagen y narrativa."}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Stories — Video corporativo e institucional", "url": "https://bsidemediaco.com/servicios/stories/", "description": "Storytelling visual de personas, procesos y empresas."}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Events — Cobertura audiovisual de eventos", "url": "https://bsidemediaco.com/servicios/events/", "description": "Documentación de eventos corporativos y de marca sin interrumpir el momento."}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social — Video de eventos sociales", "url": "https://bsidemediaco.com/servicios/social/", "description": "Recuerdos contados con sensibilidad y presencia."}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Digital — Contenido para redes sociales", "url": "https://bsidemediaco.com/servicios/digital/", "description": "Contenido pensado para moverse rápido y mantenerse fiel a la marca."}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Photography — Fotografía profesional", "url": "https://bsidemediaco.com/servicios/photography/", "description": "Fotografía creada desde la atmósfera, el detalle y la intención."}}
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brands: Video para marcas", "url": "https://bsidemediaco.com/servicios/brands/", "description": "Piezas audiovisuales que conectan marcas con personas: idea, imagen y narrativa."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Stories: Video corporativo e institucional", "url": "https://bsidemediaco.com/servicios/stories/", "description": "Storytelling visual de personas, procesos y empresas."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Events: Cobertura audiovisual de eventos", "url": "https://bsidemediaco.com/servicios/events/", "description": "Documentación de eventos corporativos y de marca sin interrumpir el momento."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social: Video de eventos sociales", "url": "https://bsidemediaco.com/servicios/social/", "description": "Recuerdos contados con sensibilidad y presencia."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Digital: Contenido para redes sociales", "url": "https://bsidemediaco.com/servicios/digital/", "description": "Contenido pensado para moverse rápido y mantenerse fiel a la marca."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Photography: Fotografía profesional", "url": "https://bsidemediaco.com/servicios/photography/", "description": "Fotografía creada desde la atmósfera, el detalle y la intención."}}
     ]
   }
 }
@@ -138,8 +138,8 @@
   .hero .wrap{position:relative;z-index:2;width:100%}
   .hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(40px,6vw,120px);align-items:end}
   .hero-side{padding-bottom:12px;border-left:2px solid var(--naranja);padding-left:clamp(24px,2.5vw,40px)}
-  .hero h1{font-size:clamp(3rem,8.2vw,10rem);line-height:.92;margin:24px 0 0}
-  .hero h1 .mask:first-child>span{white-space:nowrap}
+  .hero h1{font-size:clamp(2.4rem,5vw,6.2rem);line-height:.95;margin:22px 0 0}
+  .hero h1 .sub{max-width:none}
   .hero h1 .sub{font-size:clamp(1.1rem,2.4vw,2.6rem);line-height:1.1;font-weight:400;letter-spacing:.02em;color:var(--g25)}
   .hero h1 .mask:last-child{margin-top:14px}
   .hero p.lead{max-width:520px;font-size:clamp(1rem,1.1vw,1.2rem);line-height:1.7;color:var(--g25);margin-bottom:34px}
@@ -156,7 +156,12 @@
   /* MANIFIESTO */
   .showreel{background:var(--negro);padding:110px 0 0}
   .reel-frame{width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
+  .reel-frame{position:relative}
   .reel-frame iframe{width:100%;height:100%;border:0;display:block}
+  .reel-sound{position:absolute;right:18px;bottom:18px;z-index:3;display:flex;align-items:center;gap:10px;padding:11px 18px;background:rgba(14,14,15,.72);color:#fff;border:1px solid rgba(255,255,255,.35);font-family:var(--display);font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(6px);transition:all .25s}
+  .reel-sound svg{width:18px;height:18px;fill:currentColor}
+  .reel-sound:hover{background:var(--naranja);border-color:var(--naranja);color:var(--negro)}
+  .reel-sound.off{opacity:0;pointer-events:none}
 
   /* SERVICIOS / TRACKLIST */
   .servicios{padding:110px 0 120px;background:var(--negro-2)}
@@ -180,14 +185,17 @@
   .ruido p{max-width:600px;margin:26px auto 0;font-size:1.12rem;color:var(--g25)}
 
   /* CLIENTES */
-  .clientes{padding:120px 0;background:var(--negro-2)}
-  .clientes .eyebrow{display:block;margin-bottom:14px}
-  .clientes h2{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.02em;font-size:clamp(1.8rem,4vw,3rem);margin-bottom:54px;max-width:640px;line-height:1.05}
-  .logos{display:flex;flex-wrap:wrap;justify-content:center;padding:1px 0 0 1px}
-  .logos span{flex:0 0 calc(100% / 6);display:flex;align-items:center;justify-content:center;text-align:center;padding:28px 14px;min-height:108px;border:1px solid var(--linea-dark);margin:-1px 0 0 -1px;transition:background .25s,opacity .7s var(--ease),transform .7s var(--ease);opacity:.62;cursor:default}
-  .logos span:hover{background:var(--negro-3);opacity:1}
-  .logos span svg{max-width:100%;height:auto;display:block}
-  .logos span img{display:block;width:auto;max-width:100%;object-fit:contain}
+  .clientes{padding:44px 0 46px;background:var(--negro-2);border-top:1px solid var(--linea-dark);border-bottom:1px solid var(--linea-dark);overflow:hidden}
+  .clientes .eyebrow{display:block;margin-bottom:26px}
+  .marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+  .marquee-track{display:flex;width:max-content;animation:marquee 55s linear infinite}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  .marquee-group{display:flex;align-items:center;flex-shrink:0}
+  .marquee-group>span{display:flex;align-items:center;justify-content:center;padding:0 clamp(26px,3.4vw,58px);height:70px;opacity:.7;transition:opacity .25s}
+  .marquee-group>span:hover{opacity:1}
+  .marquee-group svg{height:26px;width:auto;display:block}
+  .marquee-group img{display:block;width:auto;max-width:none}
+  @keyframes marquee{to{transform:translateX(-50%)}}
 
   /* CTA / CONTACTO */
   .cta{padding:120px 0;background:var(--negro)}
@@ -240,6 +248,10 @@
   .foto-meta .cat{font-family:var(--display);font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--naranja);display:block;margin-bottom:3px}
   .foto-meta h3{font-family:var(--display);font-weight:500;font-size:.98rem;color:#fff}
 
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:900;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border-radius:30px;background:var(--naranja);color:var(--negro);font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .25s,background .25s}
+  .wa-float svg{width:26px;height:26px;fill:currentColor;flex-shrink:0}
+  .wa-float:hover{transform:translateY(-3px);background:#ff6f37}
+  @media (max-width:640px){.wa-float{right:16px;bottom:16px;width:56px;padding:0;justify-content:center}.wa-float span{display:none}}
   .lightbox{position:fixed;inset:0;z-index:1000;background:rgba(8,8,9,.92);display:none;align-items:center;justify-content:center;padding:5vw}
   .lightbox.open{display:flex}
   .lightbox-frame.is-video{width:100%;max-width:none;width:min(96vw,calc(85vh*1.7778));aspect-ratio:16/9;background:#000}
@@ -283,7 +295,6 @@
     .serv-lista{grid-template-columns:repeat(2,1fr)}
     .serv-lista .serv:nth-child(n){padding:32px 28px 30px 0;border-left:none}
     .serv-lista .serv:nth-child(2n){padding-left:28px;border-left:1px solid var(--linea-dark)}
-    .logos span{flex-basis:calc(100% / 3)}
     .cta-grid{grid-template-columns:1fr;gap:40px;align-items:start}
   }
   @media (max-width:640px){
@@ -291,8 +302,9 @@
     .menu{display:none}
     .menu.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;background:var(--negro);padding:24px 22px;gap:20px;border-bottom:1px solid var(--linea-dark)}
     .burger{display:block}
-    .logos span{flex-basis:calc(100% / 3);padding:18px 10px;min-height:80px}
-    .logos span img{transform:scale(.8)}
+    .marquee-group>span{padding:0 22px;height:54px}
+    .marquee-group img{transform:scale(.78)}
+    .marquee-track{animation-duration:40s}
     .sec-head .note{text-align:left}
     .sec-head{margin-bottom:32px;gap:16px}
     /* menos aire vertical en celular */
@@ -302,7 +314,6 @@
       .servicios{padding:64px 0 56px}
     .galeria{padding:64px 0 48px}
     .fotos{padding:0 0 64px}
-    .clientes h2{margin-bottom:32px}
     /* En celular: solo títulos, en 2 columnas compactas */
     .serv-lista{grid-template-columns:repeat(2,1fr)}
     .serv-lista .serv:nth-child(n){padding:18px 12px 18px 0;border-left:none;gap:6px}
@@ -314,10 +325,23 @@
     .servicios{padding:56px 0 40px}
   }
   @media (prefers-reduced-motion:reduce){
-    [data-reveal],.mask>span{opacity:1!important;transform:none!important} .logos span{opacity:.62!important}
+    [data-reveal],.mask>span{opacity:1!important;transform:none!important} .marquee-track{animation:none} .marquee{overflow-x:auto}
     *{scroll-behavior:auto!important}
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Showreel B Side Media Co.",
+  "description": "Reel de B Side Media Co., productora audiovisual en Medellín: video para marcas, eventos, contenido digital y fotografía.",
+  "thumbnailUrl": "https://i.ytimg.com/vi/OhM0gtVhrLU/maxresdefault.jpg",
+  "uploadDate": "2026-11-06",
+  "embedUrl": "https://www.youtube.com/embed/OhM0gtVhrLU",
+  "contentUrl": "https://www.youtube.com/watch?v=OhM0gtVhrLU",
+  "publisher": {"@type": "Organization", "name": "B Side Media Co.", "url": "https://bsidemediaco.com"}
+}
+</script>
 </head>
 <body>
 
@@ -341,7 +365,8 @@
 <section class="showreel" id="showreel">
   <div class="wrap">
     <div class="reel-frame" data-reveal="up">
-      <iframe src="https://www.youtube.com/embed/OhM0gtVhrLU?autoplay=1&mute=1&loop=1&playlist=OhM0gtVhrLU&rel=0&vq=hd1080" title="Showreel B Side Media Co." frameborder="0" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+      <button class="reel-sound" id="reelSound" type="button" aria-label="Activar sonido del showreel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>Activar sonido</span></button>
+      <iframe src="https://www.youtube.com/embed/OhM0gtVhrLU?autoplay=1&mute=1&loop=1&playlist=OhM0gtVhrLU&rel=0&vq=hd1080&playsinline=1&enablejsapi=1" id="reelFrame" title="Showreel B Side Media Co." frameborder="0" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
     </div>
   </div>
 </section>
@@ -349,21 +374,21 @@
 <section class="hero" id="top">
   <span id="manifiesto" aria-hidden="true"></span>
   <div class="hero-bg">
-    <img id="heroImg" src="assets/hero.jpg" alt="Producción audiovisual B Side Media Co. — detrás de cámaras">
+    <img id="heroImg" src="assets/hero.jpg" alt="Producción audiovisual B Side Media Co., detrás de cámaras">
     <video id="heroVideo" muted loop playsinline preload="auto" aria-hidden="true">
       <source src="assets/hero-reel.mp4" type="video/mp4">
     </video>
   </div>
   <div class="wrap hero-grid" data-stagger="120">
     <div class="hero-main">
-    <span class="eyebrow" data-reveal="up">Productora audiovisual · Colombia</span>
+    <span class="eyebrow" data-reveal="up">El lado B de la producción audiovisual</span>
     <h1 class="display">
-      <span class="mask"><span>El lado B</span></span>
-      <span class="mask"><span class="sub">de la producción audiovisual.</span></span>
+      <span class="mask"><span>Video y fotografía para marcas que se atreven</span></span>
+      <span class="mask"><span class="sub">Productora audiovisual en Medellín y toda Colombia.</span></span>
     </h1>
     </div>
     <div class="hero-side">
-    <p class="lead" data-reveal="up">Cambiamos la manera en que las marcas conectan con las personas. Hacemos las cosas diferente, celebramos lo espontáneo y construimos historias que la gente realmente quiere ver.</p>
+    <p class="lead" data-reveal="up">Hacemos las cosas diferente, celebramos lo espontáneo y construimos historias que la gente realmente quiere ver. Así cambiamos la manera en que las marcas conectan con las personas.</p>
     <div class="hero-actions" data-reveal="up">
       <a href="#showreel" class="btn btn-primary" id="showreelBtn">Ver showreel →</a>
       <a href="#servicios" class="btn btn-ghost">Qué hacemos</a>
@@ -374,11 +399,89 @@
 </section>
 
 
+<section class="clientes" id="clientes">
+  <div class="wrap">
+    <span class="eyebrow">Han confiado en nosotros</span>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track">
+        <div class="marquee-group">
+      <span class="logo-item" title="adidas"><img src="assets/clientes/adidas.png" alt="adidas" style="height:42px" loading="lazy"></span>
+      <span class="logo-item" title="Huawei"><img src="assets/clientes/huawei.png" alt="Huawei" style="height:24px" loading="lazy"></span>
+      <span class="logo-item" title="DiDi Food"><img src="assets/clientes/didi-food.png" alt="DiDi Food" style="height:21px" loading="lazy"></span>
+      <span class="logo-item" title="OndadeMar"><img src="assets/clientes/ondademar.png" alt="OndadeMar" style="height:20px" loading="lazy"></span>
+      <span class="logo-item" title="Triumph"><img src="assets/clientes/triumph.png" alt="Triumph" style="height:48px" loading="lazy"></span>
+      <span class="logo-item" title="Bajaj"><img src="assets/clientes/bajaj.png" alt="Bajaj" style="height:52px" loading="lazy"></span>
+      <span class="logo-item" title="Pulsar"><img src="assets/clientes/pulsar.png" alt="Pulsar" style="height:27px" loading="lazy"></span>
+      <span class="logo-item" title="Boxer"><img src="assets/clientes/boxer.png" alt="Boxer" style="height:19px" loading="lazy"></span>
+      <span class="logo-item" title="Tostao"><img src="assets/clientes/tostao.png" alt="Tostao" style="height:22px" loading="lazy"></span>
+      <span class="logo-item" title="Prebel"><img src="assets/clientes/prebel.png" alt="Prebel" style="height:24px" loading="lazy"></span>
+      <span class="logo-item" title="Alion"><img src="assets/clientes/alion.png" alt="Alion" style="height:31px" loading="lazy"></span>
+      <span class="logo-item" title="UMA"><img src="assets/clientes/uma.png" alt="UMA" style="height:28px" loading="lazy"></span>
+      <span class="logo-item" title="Wild & Pacific"><img src="assets/clientes/wild-pacific.png" alt="Wild & Pacific" style="height:11px" loading="lazy"></span>
+      <span class="logo-item" title="La Fortuna">
+        <svg viewBox="0 0 260 60" height="26" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="40" font-family="Georgia,serif" font-size="24" font-style="italic" font-weight="400" fill="white" letter-spacing="1">La Fortuna</text>
+        </svg>
+      </span>
+      <span class="logo-item" title="Elaya"><img src="assets/clientes/elaya.png" alt="Elaya" style="height:23px" loading="lazy"></span>
+      <span class="logo-item" title="Bad Influencer"><img src="assets/clientes/bad-influencer.png" alt="Bad Influencer" style="height:28px" loading="lazy"></span>
+      <span class="logo-item" title="Colombian Coffee Roasters">
+        <svg viewBox="0 0 300 65" height="26" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="26" font-family="Georgia,serif" font-size="14" font-weight="400" fill="white" letter-spacing="2">COLOMBIAN</text>
+          <text x="0" y="48" font-family="Georgia,serif" font-size="14" font-weight="700" fill="white" letter-spacing="2">COFFEE ROASTERS</text>
+        </svg>
+      </span>
+      <span class="logo-item" title="Bary"><img src="assets/clientes/bary.png" alt="Bary" style="height:40px" loading="lazy"></span>
+      <span class="logo-item" title="Fiber">
+        <svg viewBox="0 0 160 60" height="28" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="44" font-family="Arial,sans-serif" font-size="32" font-weight="300" fill="white" letter-spacing="4">FIBER</text>
+        </svg>
+      </span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+      <span class="logo-item" title="adidas"><img src="assets/clientes/adidas.png" alt="adidas" style="height:42px" loading="lazy"></span>
+      <span class="logo-item" title="Huawei"><img src="assets/clientes/huawei.png" alt="Huawei" style="height:24px" loading="lazy"></span>
+      <span class="logo-item" title="DiDi Food"><img src="assets/clientes/didi-food.png" alt="DiDi Food" style="height:21px" loading="lazy"></span>
+      <span class="logo-item" title="OndadeMar"><img src="assets/clientes/ondademar.png" alt="OndadeMar" style="height:20px" loading="lazy"></span>
+      <span class="logo-item" title="Triumph"><img src="assets/clientes/triumph.png" alt="Triumph" style="height:48px" loading="lazy"></span>
+      <span class="logo-item" title="Bajaj"><img src="assets/clientes/bajaj.png" alt="Bajaj" style="height:52px" loading="lazy"></span>
+      <span class="logo-item" title="Pulsar"><img src="assets/clientes/pulsar.png" alt="Pulsar" style="height:27px" loading="lazy"></span>
+      <span class="logo-item" title="Boxer"><img src="assets/clientes/boxer.png" alt="Boxer" style="height:19px" loading="lazy"></span>
+      <span class="logo-item" title="Tostao"><img src="assets/clientes/tostao.png" alt="Tostao" style="height:22px" loading="lazy"></span>
+      <span class="logo-item" title="Prebel"><img src="assets/clientes/prebel.png" alt="Prebel" style="height:24px" loading="lazy"></span>
+      <span class="logo-item" title="Alion"><img src="assets/clientes/alion.png" alt="Alion" style="height:31px" loading="lazy"></span>
+      <span class="logo-item" title="UMA"><img src="assets/clientes/uma.png" alt="UMA" style="height:28px" loading="lazy"></span>
+      <span class="logo-item" title="Wild & Pacific"><img src="assets/clientes/wild-pacific.png" alt="Wild & Pacific" style="height:11px" loading="lazy"></span>
+      <span class="logo-item" title="La Fortuna">
+        <svg viewBox="0 0 260 60" height="26" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="40" font-family="Georgia,serif" font-size="24" font-style="italic" font-weight="400" fill="white" letter-spacing="1">La Fortuna</text>
+        </svg>
+      </span>
+      <span class="logo-item" title="Elaya"><img src="assets/clientes/elaya.png" alt="Elaya" style="height:23px" loading="lazy"></span>
+      <span class="logo-item" title="Bad Influencer"><img src="assets/clientes/bad-influencer.png" alt="Bad Influencer" style="height:28px" loading="lazy"></span>
+      <span class="logo-item" title="Colombian Coffee Roasters">
+        <svg viewBox="0 0 300 65" height="26" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="26" font-family="Georgia,serif" font-size="14" font-weight="400" fill="white" letter-spacing="2">COLOMBIAN</text>
+          <text x="0" y="48" font-family="Georgia,serif" font-size="14" font-weight="700" fill="white" letter-spacing="2">COFFEE ROASTERS</text>
+        </svg>
+      </span>
+      <span class="logo-item" title="Bary"><img src="assets/clientes/bary.png" alt="Bary" style="height:40px" loading="lazy"></span>
+      <span class="logo-item" title="Fiber">
+        <svg viewBox="0 0 160 60" height="28" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="44" font-family="Arial,sans-serif" font-size="32" font-weight="300" fill="white" letter-spacing="4">FIBER</text>
+        </svg>
+      </span>
+        </div>
+    </div>
+  </div>
+</section>
+
 <section class="galeria" id="portafolio">
   <div class="wrap">
     <div class="sec-head">
       <h2 class="mask"><span>Nuestro trabajo</span></h2>
-      <p class="note" data-reveal="up">Una muestra de proyectos reales. Esta sección se actualiza seguido — vuelve pronto por más.</p>
+      <p class="note" data-reveal="up">Una muestra de proyectos reales para marcas de todo el país.</p>
     </div>
     <div class="video-grid" id="videoGrid" data-stagger="90">
       <p class="video-empty" id="videoEmpty">Estamos cargando los videos…</p>
@@ -429,7 +532,7 @@
       <a class="serv" data-reveal="up" href="servicios/social/">
         <span class="serv-idx">B / 04</span>
         <h3>Social</h3>
-        <p>Celebramos lo cercano, lo espontáneo y lo real. Recuerdos contados con sensibilidad y presencia.</p>
+        <p>Mostramos lo cercano, lo espontáneo y lo real. Recuerdos contados con sensibilidad y presencia.</p>
         <span class="serv-mas">Ver más →</span>
       </a>
       <a class="serv" data-reveal="up" href="servicios/digital/">
@@ -456,86 +559,6 @@
       <span class="mask"><span>a hacer ruido</span></span>
     </h2>
     <p data-reveal="up">Llevamos cada idea más lejos para convertirla en algo imposible de ignorar.</p>
-  </div>
-</section>
-
-<section class="clientes" id="clientes">
-  <div class="wrap">
-    <span class="eyebrow" data-reveal="up">Han confiado en nosotros</span>
-    <h2 data-reveal="up">Marcas que se atrevieron a hacer las cosas de otra manera.</h2>
-    <div class="logos" data-stagger="55">
-
-      <!-- adidas -->
-      <span title="adidas"><img src="assets/clientes/adidas.png" alt="adidas" style="height:42px" loading="lazy"></span>
-
-      <!-- Huawei -->
-      <span title="Huawei"><img src="assets/clientes/huawei.png" alt="Huawei" style="height:24px" loading="lazy"></span>
-
-      <!-- DiDi Food -->
-      <span title="DiDi Food"><img src="assets/clientes/didi-food.png" alt="DiDi Food" style="height:21px" loading="lazy"></span>
-
-      <!-- OndadeMar -->
-      <span title="OndadeMar"><img src="assets/clientes/ondademar.png" alt="OndadeMar" style="height:20px" loading="lazy"></span>
-
-      <!-- Triumph -->
-      <span title="Triumph"><img src="assets/clientes/triumph.png" alt="Triumph" style="height:48px" loading="lazy"></span>
-
-      <!-- Bajaj -->
-      <span title="Bajaj"><img src="assets/clientes/bajaj.png" alt="Bajaj" style="height:52px" loading="lazy"></span>
-
-      <!-- Pulsar -->
-      <span title="Pulsar"><img src="assets/clientes/pulsar.png" alt="Pulsar" style="height:27px" loading="lazy"></span>
-
-      <!-- Boxer -->
-      <span title="Boxer"><img src="assets/clientes/boxer.png" alt="Boxer" style="height:19px" loading="lazy"></span>
-
-      <!-- Tostao -->
-      <span title="Tostao"><img src="assets/clientes/tostao.png" alt="Tostao" style="height:22px" loading="lazy"></span>
-
-      <!-- Prebel -->
-      <span title="Prebel"><img src="assets/clientes/prebel.png" alt="Prebel" style="height:24px" loading="lazy"></span>
-
-      <!-- Alion -->
-      <span title="Alion"><img src="assets/clientes/alion.png" alt="Alion" style="height:31px" loading="lazy"></span>
-
-      <!-- UMA -->
-      <span title="UMA"><img src="assets/clientes/uma.png" alt="UMA" style="height:28px" loading="lazy"></span>
-
-      <!-- Wild & Pacific -->
-      <span title="Wild & Pacific"><img src="assets/clientes/wild-pacific.png" alt="Wild & Pacific" style="height:11px" loading="lazy"></span>
-
-      <!-- La Fortuna -->
-      <span title="La Fortuna">
-        <svg viewBox="0 0 260 60" height="26" xmlns="http://www.w3.org/2000/svg">
-          <text x="0" y="40" font-family="Georgia,serif" font-size="24" font-style="italic" font-weight="400" fill="white" letter-spacing="1">La Fortuna</text>
-        </svg>
-      </span>
-
-      <!-- Elaya -->
-      <span title="Elaya"><img src="assets/clientes/elaya.png" alt="Elaya" style="height:23px" loading="lazy"></span>
-
-      <!-- Bad Influencer -->
-      <span title="Bad Influencer"><img src="assets/clientes/bad-influencer.png" alt="Bad Influencer" style="height:28px" loading="lazy"></span>
-
-      <!-- Colombian Coffee Roasters -->
-      <span title="Colombian Coffee Roasters">
-        <svg viewBox="0 0 300 65" height="26" xmlns="http://www.w3.org/2000/svg">
-          <text x="0" y="26" font-family="Georgia,serif" font-size="14" font-weight="400" fill="white" letter-spacing="2">COLOMBIAN</text>
-          <text x="0" y="48" font-family="Georgia,serif" font-size="14" font-weight="700" fill="white" letter-spacing="2">COFFEE ROASTERS</text>
-        </svg>
-      </span>
-
-      <!-- Bary -->
-      <span title="Bary"><img src="assets/clientes/bary.png" alt="Bary" style="height:40px" loading="lazy"></span>
-
-      <!-- Fiber -->
-      <span title="Fiber">
-        <svg viewBox="0 0 160 60" height="28" xmlns="http://www.w3.org/2000/svg">
-          <text x="0" y="44" font-family="Arial,sans-serif" font-size="32" font-weight="300" fill="white" letter-spacing="4">FIBER</text>
-        </svg>
-      </span>
-
-    </div>
   </div>
 </section>
 
@@ -573,7 +596,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© <span id="year"></span> B Side Media Co. — Todos los derechos reservados.</span>
+      <span>© <span id="year"></span> B Side Media Co. Todos los derechos reservados.</span>
       <div class="socials">
         <a href="https://www.instagram.com/bsidemediaco" target="_blank" rel="noopener">Instagram</a>
       </div>
@@ -594,7 +617,6 @@
   var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
 
   /* tag client logos for staggered reveal */
-  document.querySelectorAll('.logos span').forEach(function(s){s.setAttribute('data-reveal','up')});
 
   var animated = Array.prototype.slice.call(document.querySelectorAll('[data-reveal], .mask'));
 
@@ -651,6 +673,16 @@
     }
     window.addEventListener('scroll',onScroll,{passive:true});
   }
+  /* ====== SHOWREEL: botón de sonido (los navegadores no permiten arrancar con sonido) ====== */
+  (function(){
+    var b=document.getElementById('reelSound'), f=document.getElementById('reelFrame');
+    if(!b||!f) return;
+    b.addEventListener('click',function(){
+      var cmd=function(fn,args){ f.contentWindow.postMessage(JSON.stringify({event:'command',func:fn,args:args||[]}),'*'); };
+      cmd('unMute'); cmd('setVolume',[100]); cmd('playVideo');
+      b.classList.add('off');
+    });
+  })();
   /* ====== PORTAFOLIO: FOTOS Y VIDEOS ======
      Esta sección lee el archivo content/portafolio.json.
      Para agregar, quitar o cambiar una foto o video, edita SOLO ese archivo
@@ -762,5 +794,6 @@
       });
   })();
 </script>
+<a class="wa-float" href="https://wa.me/573168695292?text=Hola%20Bside%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.18 1.62 6L4 29l8.24-1.6a12.1 12.1 0 0 0 3.8.6C22.67 28 28 22.64 28 16.03 28 9.42 22.67 3 16.04 3zm0 22.04c-1.2 0-2.38-.2-3.5-.6l-.5-.18-4.88.95.97-4.68-.2-.5a9.9 9.9 0 0 1-1.35-5.04C6.58 9.53 10.82 5.3 16.04 5.3c5.2 0 9.43 4.22 9.43 9.73 0 5.5-4.23 10.01-9.43 10.01zm5.2-7.36c-.28-.14-1.68-.83-1.94-.92-.26-.1-.45-.14-.64.14-.19.28-.73.92-.9 1.1-.16.2-.33.21-.61.07-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.41-1.68-1.58-1.96-.16-.28-.02-.43.12-.57.13-.12.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.64-1.53-.87-2.1-.23-.55-.47-.47-.64-.48h-.55c-.19 0-.5.07-.75.35-.26.28-.98.96-.98 2.34 0 1.37 1 2.7 1.15 2.89.14.19 1.97 3.01 4.78 4.22.67.29 1.19.46 1.6.59.67.21 1.28.18 1.76.11.54-.08 1.68-.69 1.91-1.35.24-.66.24-1.23.17-1.35-.07-.12-.26-.19-.54-.33z"/></svg><span>Cotiza tu proyecto</span></a>
 </body>
 </html>
