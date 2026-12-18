@@ -175,5 +175,159 @@
     "titulo": "Wingfoil · Sesión Calima",
     "categoria": "Photography",
     "imagen": "assets/portafolio/calima-wingfoil-01.jpg"
+  },
+  {
+    "tipo": "video",
+    "titulo": "Mochi · Video de marca",
+    "categoria": "Brands",
+    "youtubeId": "c9CwQI3eRiw",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Discover 125 · Video principal",
+    "categoria": "Brands",
+    "youtubeId": "GlUvY7a72so",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Boxer CT100 · Comercial Boxer Racing",
+    "categoria": "Brands",
+    "youtubeId": "IUAB37bKd5Y",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Sinestesia · Campaña",
+    "categoria": "Brands",
+    "youtubeId": "L4-xKYmfqSc",
+    "formato": "vertical",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Wild Comuna · Campaña",
+    "categoria": "Brands",
+    "youtubeId": "NWTXPdR_0Mk",
+    "formato": "vertical",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Wild · Video de marca",
+    "categoria": "Brands",
+    "youtubeId": "1SprHwwe5DY",
+    "formato": "vertical",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Higuita x Betsson · Video de marca",
+    "categoria": "Stories",
+    "youtubeId": "TD5tbv0he_g",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "WWF Colombia · Las cantaoras del Pacífico",
+    "categoria": "Stories",
+    "youtubeId": "VgDPKg3LEcM",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Monómadas · Chocó",
+    "categoria": "Stories",
+    "youtubeId": "DxTlZ5ypyIE",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Hermanos · Video de marca",
+    "categoria": "Stories",
+    "youtubeId": "osDLQe2ZsCw",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "All Times · Videoclip",
+    "categoria": "Stories",
+    "youtubeId": "Y8JygJkX7qE",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Pulsarmanía 2025 · Aftermovie Medellín",
+    "categoria": "Events",
+    "youtubeId": "NzUrxOlxfKs",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "MasterMech 2026 · Evento",
+    "categoria": "Events",
+    "youtubeId": "jmI-C1QT2Z4",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "BeachWed · Boda en la playa",
+    "categoria": "Social",
+    "youtubeId": "ROoL49Ry7Ws",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Pulsar NS400Z · Light",
+    "categoria": "Digital",
+    "youtubeId": "2EBmh62BFwU",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Matt · Video de producto",
+    "categoria": "Digital",
+    "youtubeId": "s7gYXzDtygE",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "GuestBook · Video digital",
+    "categoria": "Digital",
+    "youtubeId": "ShI8DCdrqoc",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Fiber · Backstage de campaña",
+    "categoria": "Digital",
+    "youtubeId": "TWFtKff_Br4",
+    "formato": "vertical",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Redes expectativa · Campaña de expectativa",
+    "categoria": "Digital",
+    "youtubeId": "Mu16rqFPNu0",
+    "formato": "vertical",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Ohmyvit · Ensalada",
+    "categoria": "Digital",
+    "youtubeId": "FVzXUrVmdYU",
+    "formato": "vertical",
+    "soloCategoria": true
+  },
+  {
+    "tipo": "video",
+    "titulo": "Tostao · Video de producto",
+    "categoria": "Digital",
+    "youtubeId": "qvrN9bLmWFo",
+    "formato": "vertical",
+    "soloCategoria": true
   }
 ]
