@@ -158,9 +158,10 @@
   .reel-frame{width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
   .reel-frame{position:relative}
   .reel-frame iframe{width:100%;height:100%;border:0;display:block}
-  .reel-sound{position:absolute;right:18px;bottom:18px;z-index:3;display:flex;align-items:center;gap:10px;padding:11px 18px;background:rgba(14,14,15,.72);color:#fff;border:1px solid rgba(255,255,255,.35);font-family:var(--display);font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(6px);transition:all .25s}
-  .reel-sound svg{width:18px;height:18px;fill:currentColor}
-  .reel-sound:hover{background:var(--naranja);border-color:var(--naranja);color:var(--negro)}
+  .reel-sound{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;display:flex;align-items:center;gap:12px;padding:16px 28px;background:var(--naranja);color:var(--negro);border:none;border-radius:999px;font-family:var(--display);font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;cursor:pointer;box-shadow:0 10px 40px rgba(0,0,0,.45);transition:transform .25s,background .25s,opacity .3s;animation:reelPulse 2.4s ease-in-out infinite}
+  .reel-sound svg{width:20px;height:20px;fill:currentColor}
+  .reel-sound:hover{background:#fff;transform:translate(-50%,-50%) scale(1.05);animation:none}
+  @keyframes reelPulse{0%,100%{box-shadow:0 10px 40px rgba(0,0,0,.45),0 0 0 0 rgba(228,94,37,.55)}50%{box-shadow:0 10px 40px rgba(0,0,0,.45),0 0 0 14px rgba(228,94,37,0)}}
   .reel-sound.off{opacity:0;pointer-events:none}
 
   /* SERVICIOS / TRACKLIST */
@@ -292,6 +293,12 @@
   @media (max-width:980px){
       .hero-grid{grid-template-columns:1fr;gap:34px;align-items:start}
     .hero-side{border-left:none;padding-left:0;padding-bottom:0}
+    .hero{min-height:0;padding:72px 0 64px}
+    .scrollcue{display:none}
+    .hero p.lead{max-width:560px;margin-bottom:28px}
+    .hero h1{font-size:clamp(2.2rem,7vw,3.6rem)}
+    .hero h1 .sub{font-size:clamp(1rem,3vw,1.35rem)}
+    .showreel{padding-top:96px}
     .serv-lista{grid-template-columns:repeat(2,1fr)}
     .serv-lista .serv:nth-child(n){padding:32px 28px 30px 0;border-left:none}
     .serv-lista .serv:nth-child(2n){padding-left:28px;border-left:1px solid var(--linea-dark)}
@@ -309,8 +316,12 @@
     .sec-head{margin-bottom:32px;gap:16px}
     /* menos aire vertical en celular */
     .showreel{padding-top:84px}
-    .hero{min-height:0;padding:64px 0 60px}
-    .scrollcue{display:none}
+    .hero{min-height:0;padding:52px 0 48px}
+    .hero .eyebrow{letter-spacing:.18em;line-height:1.6;font-size:.66rem}
+    .reel-sound{padding:11px 18px;font-size:.66rem;gap:8px}
+    .reel-sound svg{width:16px;height:16px}
+    .hero-actions{gap:10px}
+    .hero-actions .btn{padding:14px 20px;font-size:.74rem}
       .servicios{padding:64px 0 56px}
     .galeria{padding:64px 0 48px}
     .fotos{padding:0 0 64px}
