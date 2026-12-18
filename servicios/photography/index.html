@@ -16,13 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
 <meta property="og:site_name" content="B Side Media Co.">
-<meta property="og:title" content="Fotografía — B Side Media Co. | Medellín">
+<meta property="og:title" content="Fotografía | B Side Media Co. Medellín">
 <meta property="og:description" content="Fotografía profesional en Medellín: producto, marca, eventos y editorial. Fotografía creada desde la atmósfera, el detalle y la intención de cada escena.">
 <meta property="og:url" content="https://bsidemediaco.com/servicios/photography/">
 <meta property="og:image" content="https://bsidemediaco.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="B Side Media Co. — Productora audiovisual en Medellín, Colombia">
+<meta property="og:image:alt" content="B Side Media Co. | Productora audiovisual en Medellín, Colombia">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -107,6 +107,17 @@
   .foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;color:var(--g50);font-size:.85rem}
   .foot img{height:22px}
   .foot a{color:var(--g25)}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .hero-cta a{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;transition:all .25s}
+  .hero-cta .pri{background:var(--naranja);color:var(--negro)}
+  .hero-cta .pri:hover{background:#ff6f37}
+  .hero-cta .sec{border:1px solid #3a3a3d;color:#fff}
+  .hero-cta .sec:hover{border-color:#fff}
+  .hero-cta svg{width:18px;height:18px;fill:currentColor}
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:900;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 16px;border-radius:30px;background:var(--naranja);color:var(--negro);font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .25s}
+  .wa-float svg{width:26px;height:26px;fill:currentColor;flex-shrink:0}
+  .wa-float:hover{transform:translateY(-3px)}
+  @media (max-width:640px){.wa-float{right:16px;bottom:16px;width:56px;padding:0;justify-content:center}.wa-float span{display:none}}
   @media(max-width:900px){.video-grid{grid-template-columns:repeat(2,1fr)}.menu{display:none}}
   @media(max-width:560px){.video-grid{grid-template-columns:1fr}.tracknav{grid-template-columns:1fr}.tracknav .next{border-left:0;border-top:1px solid var(--linea);text-align:left}}
   @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -117,7 +128,7 @@
 <header>
   <div class="wrap">
     <nav>
-      <a class="brand" href="../../"><img src="../../assets/logos/logo-bside-blanco.png" alt="B Side Media Co. — Productora audiovisual en Medellín"></a>
+      <a class="brand" href="../../"><img src="../../assets/logos/logo-bside-blanco.png" alt="B Side Media Co. | Productora audiovisual en Medellín"></a>
       <div class="menu">
         <a href="../../#manifiesto">Nosotros</a>
         <a href="../../#servicios">Servicios</a>
@@ -132,9 +143,10 @@
   <span class="tracknum" aria-hidden="true">B/06</span>
   <div class="wrap">
     <span class="crumb eyebrow"><a href="../../">Inicio</a> &nbsp;/&nbsp; <a href="../../#servicios">Servicios</a> &nbsp;/&nbsp; Photography</span>
-    <span class="idx">B / 06 — Photography</span>
+    <span class="idx">B / 06 · Photography</span>
     <h1>Fotografía</h1>
-    <p>Fotografía profesional en Medellín para marcas, producto y eventos. Creada desde la atmósfera, el detalle y la intención de cada escena.</p>
+    <p>Fotografía profesional para marcas, producto y eventos en Medellín y toda Colombia. Creada desde la atmósfera, el detalle y la intención de cada escena.</p>
+    <div class="hero-cta"><a class="pri" href="https://wa.me/573168695292?text=Hola%20Bside%2C%20quiero%20cotizar%20un%20proyecto%20de%20Photography" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.18 1.62 6L4 29l8.24-1.6a12.1 12.1 0 0 0 3.8.6C22.67 28 28 22.64 28 16.03 28 9.42 22.67 3 16.04 3zm0 22.04c-1.2 0-2.38-.2-3.5-.6l-.5-.18-4.88.95.97-4.68-.2-.5a9.9 9.9 0 0 1-1.35-5.04C6.58 9.53 10.82 5.3 16.04 5.3c5.2 0 9.43 4.22 9.43 9.73 0 5.5-4.23 10.01-9.43 10.01zm5.2-7.36c-.28-.14-1.68-.83-1.94-.92-.26-.1-.45-.14-.64.14-.19.28-.73.92-.9 1.1-.16.2-.33.21-.61.07-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.41-1.68-1.58-1.96-.16-.28-.02-.43.12-.57.13-.12.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.64-1.53-.87-2.1-.23-.55-.47-.47-.64-.48h-.55c-.19 0-.5.07-.75.35-.26.28-.98.96-.98 2.34 0 1.37 1 2.7 1.15 2.89.14.19 1.97 3.01 4.78 4.22.67.29 1.19.46 1.6.59.67.21 1.28.18 1.76.11.54-.08 1.68-.69 1.91-1.35.24-.66.24-1.23.17-1.35-.07-.12-.26-.19-.54-.33z"/></svg>Cotizar por WhatsApp</a><a class="sec" href="../../#contacto">Ver contacto</a></div>
   </div>
 </section>
 
@@ -149,22 +161,22 @@
 </section>
 
 <nav class="tracknav" aria-label="Otros servicios">
-  <a href="../digital/"><span class="lbl">← Track anterior</span><span class="tt">B/05 — Digital</span></a>
-  <a class="next" href="../brands/"><span class="lbl">Siguiente track →</span><span class="tt">B/01 — Brands</span></a>
+  <a href="../digital/"><span class="lbl">← Track anterior</span><span class="tt">B/05 · Digital</span></a>
+  <a class="next" href="../brands/"><span class="lbl">Siguiente track →</span><span class="tt">B/01 · Brands</span></a>
 </nav>
 
 <section class="cta">
   <div class="wrap">
     <span class="eyebrow" style="color:rgba(14,14,15,.7)">Conéctate con nosotros</span>
     <h2>¿Qué esperas para hacer las cosas de otra manera?</h2>
-    <a class="btn" href="https://wa.me/573168695292">Hablemos →</a>
+    <a class="btn" href="https://wa.me/573168695292?text=Hola%20Bside%2C%20quiero%20cotizar%20un%20proyecto%20de%20Photography" target="_blank" rel="noopener">Hablemos →</a>
   </div>
 </section>
 
 <footer>
   <div class="wrap foot">
     <img src="../../assets/logos/logo-bside-blanco.png" alt="B Side Media Co.">
-    <span>© <span id="year"></span> B Side Media Co. — Productora audiovisual · Medellín, Colombia</span>
+    <span>© <span id="year"></span> B Side Media Co. · Productora audiovisual en Medellín, Colombia</span>
     <a href="https://www.instagram.com/bsidemediaco" target="_blank" rel="noopener">Instagram</a>
   </div>
 </footer>
@@ -219,5 +231,6 @@
       .catch(function(){ empty.hidden = false; });
   })();
 </script>
+<a class="wa-float" href="https://wa.me/573168695292?text=Hola%20Bside%2C%20quiero%20cotizar%20un%20proyecto%20de%20Photography" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.18 1.62 6L4 29l8.24-1.6a12.1 12.1 0 0 0 3.8.6C22.67 28 28 22.64 28 16.03 28 9.42 22.67 3 16.04 3zm0 22.04c-1.2 0-2.38-.2-3.5-.6l-.5-.18-4.88.95.97-4.68-.2-.5a9.9 9.9 0 0 1-1.35-5.04C6.58 9.53 10.82 5.3 16.04 5.3c5.2 0 9.43 4.22 9.43 9.73 0 5.5-4.23 10.01-9.43 10.01zm5.2-7.36c-.28-.14-1.68-.83-1.94-.92-.26-.1-.45-.14-.64.14-.19.28-.73.92-.9 1.1-.16.2-.33.21-.61.07-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.41-1.68-1.58-1.96-.16-.28-.02-.43.12-.57.13-.12.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.64-1.53-.87-2.1-.23-.55-.47-.47-.64-.48h-.55c-.19 0-.5.07-.75.35-.26.28-.98.96-.98 2.34 0 1.37 1 2.7 1.15 2.89.14.19 1.97 3.01 4.78 4.22.67.29 1.19.46 1.6.59.67.21 1.28.18 1.76.11.54-.08 1.68-.69 1.91-1.35.24-.66.24-1.23.17-1.35-.07-.12-.26-.19-.54-.33z"/></svg><span>Cotiza tu proyecto</span></a>
 </body>
 </html>
